@@ -3,11 +3,11 @@
 Create a file with the content:
 
 ```
-  ! Swap caps lock and escape
-  remove Lock = Caps_Lock
-  keysym Escape = Caps_lock
-  keysym Caps_lock = Escape
-  add Lock = Caps_Lock
+! Swap caps lock and escape
+remove Lock = Caps_Lock
+keysym Escape = Caps_lock
+keysym Caps_lock = Escape
+add Lock = Caps_Lock
 ```
 call it ".speedswapper". Then type in the terminal:
 ``` $ xmodmap ~/.speedswapper ```
