@@ -14,3 +14,17 @@
   * `daw` delete the word where the cursor stands in, `aw` is the text object for selecting current word
   * `w` moves the cursor to the first character of a word
   * `b` is `w` in reversed direction
+  * `<C-a>` increases the nearest ahead number by 1(default)
+  * `<C-x>` same as `<C-a>` but with substraction
+  * `dap` delete an entire paragraph, `p`-`{motion}` is for paragraph
+  * `gU{motion}` uppercase - `gUU` short for uppercase a line
+  * `gu{motion}` downcase -`guu` short for downcase a line
+  * `g~{motion}` reverse the case - `g~~` reverse case of a line
+  * when an operator command is invoked (with no motion), it acts upon the current line
+  * `==` autoindent
+  * `<C-o>` switch to Insert Normal mode
+  * `<C-h>` delete back one character
+  * `<C-w>` delete back one word
+  * `<C-u>` delete to start of line
+  * `t{char}` motion - till character
+* `<C-r>{num}` - in INSERT MODE - paste the register{num}
