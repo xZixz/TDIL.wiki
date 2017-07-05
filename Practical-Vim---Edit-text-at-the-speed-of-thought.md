@@ -27,4 +27,17 @@
   * `<C-w>` delete back one word
   * `<C-u>` delete to start of line
   * `t{char}` motion - till character
-* `<C-r>{num}` - in INSERT MODE - paste the register{num}
+  * `<C-r>{num}` - in INSERT MODE - paste the register{num}
+  * `<C-r>=` - in INSERT MODE - type in the expression for expression register
+  * `<C-v>{code}` `<C-v>u{code}` - in INSERT MODE - insert special character
+  * `ga`- show the info of the character the cursor is standing on, including character code
+  * `<C-k>{char1}{char2}` - insert the character using Digraph
+  * `r` `R` - switch to Replace Mode, `r` replace one single character, `R` replace multiple characters, back to Normal Mode by pressing `<Esc>`
+  * `gR` - switch to Virtual Replace Mode, which treats tab character as though it consisted of spaces.
+
+> July 5 2017
+  * `v` enable character-wise Visual Mode
+  * `V` enable line-wise Visual Mode
+  * `<C-v>` enable block-wise Visual Mode
+  * `gv` reselect the last visual selection
+  * `o` in VISUAL MODE go to other end of highlighted text
