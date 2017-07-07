@@ -43,5 +43,16 @@
   * `o` in VISUAL MODE go to other end of highlighted text
 
 > July 6 2017
-* `{num}G` go to the line num
+  * `{num}G` go to the line num
+  * `:{num}` Command Line Mode: the line to be chosen
+  * `:{start},{end}` Command Line Mode: range of lines to be chosen
+  * `:.` Command Line Mode: current line
+  * `:$` Command Line Mode: line at the at of the file
+  * `:%` Command Line Mode: all the file
+  * `:'<,'>` Command Line Mode: selected text of Visual Mode
+  * `:/{regex}/,/{regex}/` Command Line Mode: choose text bases on matched patterns
+  * `:{range}{+/-}{num}` Command Line Mode: offset from the range
+  * `zz`: Scroll the screen with the cursor in the middle of the screen
+
+  
 
