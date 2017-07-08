@@ -58,4 +58,5 @@
   * `:[range]t{address}` copy a range to the address
   * `:[range]m{addresss}` move a range the address
   
-
+> July 8 2017
+  * `:[range]normal {Normal Mode Command}` execute Normal Mode Command in Command Line Mode
