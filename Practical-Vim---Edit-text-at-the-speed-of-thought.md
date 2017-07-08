@@ -64,3 +64,10 @@
   * `<C-r><C-w>` to put the current word at the cursor to Command Line Mode
   * Put `set history=200` to `vimrc` file to increase the number of command to be saved in Vim history
   * `<C-f>` in Command Line Mode switch into command-line window
+  * `!{shell-command}` execute shell command in Command Line Mode
+  * `%` in command line is represents the current file name
+  * `:shell` to open an interactive shell session, `$exit` to return back to Vim
+  * Can use `Ctrl-z` and `fg` bash shell instead of above, it's easier
+  * `:read !{shell-command}` output the result of the command to buffer
+  * `:write !{shell-command}` use lines in buffer as argument of of the shell command
+  * `!{motion}` to set a selection then jump into Command Line Mode with `!` after the selection to prepare for `:[range]!{shell-command}`
