@@ -53,6 +53,8 @@
   * `:/{regex}/,/{regex}/` Command Line Mode: choose text bases on matched patterns
   * `:{range}{+/-}{num}` Command Line Mode: offset from the range
   * `zz`: Scroll the screen with the cursor in the middle of the screen
+
+> July 7 2017
   * `:[range]t{address}` copy a range to the address
   * `:[range]m{addresss}` move a range the address
   
