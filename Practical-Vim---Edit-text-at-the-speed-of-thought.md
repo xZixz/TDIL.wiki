@@ -60,3 +60,4 @@
   
 > July 8 2017
   * `:[range]normal {Normal Mode Command}` execute Normal Mode Command in Command Line Mode
+  * `<C-d>` in Command Line Mode shows suggestions, <Tab> to move around selections
