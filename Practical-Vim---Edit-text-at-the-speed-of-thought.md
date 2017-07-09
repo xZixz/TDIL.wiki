@@ -41,6 +41,7 @@
   * `<C-v>` enable block-wise Visual Mode
   * `gv` reselect the last visual selection
   * `o` in VISUAL MODE go to other end of highlighted text
+  * `it` the motion to choose `inside a tag`
 
 > July 6 2017
   * `{num}G` go to the line num
