@@ -72,3 +72,8 @@
   * `:read !{shell-command}` output the result of the command to buffer
   * `:write !{shell-command}` use lines in buffer as argument of of the shell command
   * `!{motion}` to set a selection then jump into Command Line Mode with `!` after the selection to prepare for `:[range]!{shell-command}`
+
+> July 9 2017
+  * `:ls` shows all the buffers loaded
+  * `:bprev, :bnext, :bfirst, :blast, :b{num}` navigate to a buffer, `:bp, :bn, :bf, :bl` are for short respectively
+  * `[b, ]b, [B, ]B` are the same as above respectively if use `unimpaired` plugin
