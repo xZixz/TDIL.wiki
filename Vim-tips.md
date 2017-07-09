@@ -12,3 +12,9 @@ add Lock = Caps_Lock
 ```
 call it ".speedswapper". Then type in the terminal:
 ``` $ xmodmap ~/.speedswapper ```
+
+> July 9 2017
+## Show line number
+Put this in `~/.vimrc` file
+
+```set number```
