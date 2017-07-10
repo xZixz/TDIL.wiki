@@ -87,3 +87,17 @@
   * `:e` read file from dist back into the buffer
   * `:qa` close all windows
   * `:wa` write all modified buffers to disk
+  * `<C-w>s` splits the current window horizontally
+  * `<C-w>v` splits the current window vertically
+  * `sp {file}` splits the current window horizontally, loads `{file}` into the new window
+  * `vsp {file}` splits the current window vertically, loads `{file}` into the new window
+  * `<C-w>w cycles between windows
+  * `<C-w>{h,j,k,l} Focus the window with directions
+  * `cl` or `<C-w>c` closes current active window
+  * `on` or `<C-w>o` keeps only current window
+  * `<C-w>=` equalizes width and height of all windows
+  * `<C-w>_` maximizes the height of current active window
+  * `<C-w>|` maximizes the width of current active window
+  * `{n}<C-w>_` sets current active window height to `n` rows
+  * `{n}<C-w>|` sets currents active window width to `n` columns
+  * Watch screencast on Vimcasts.org: http://vimcasts.org/e/7 to know more about the possibilities of rearranging windows
