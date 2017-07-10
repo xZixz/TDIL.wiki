@@ -77,3 +77,13 @@
   * `:ls` shows all the buffers loaded
   * `:bprev, :bnext, :bfirst, :blast, :b{num}` navigate to a buffer, `:bp, :bn, :bf, :bl` are for short respectively
   * `[b, ]b, [B, ]B` are the same as above respectively if use `unimpaired` plugin
+
+
+> July 10 2017
+  * `:args {arglist}` put files in argument list
+  * `:args` show argument lists
+  * `**` wildcard used for recursing down the subfolers
+  * `:args \`command\`` output the command result to `args`
+  * `:e` read file from dist back into the buffer
+  * `:qa` close all windows
+  * `:wa` write all modified buffers to disk
