@@ -92,7 +92,7 @@
   * `sp {file}` splits the current window horizontally, loads `{file}` into the new window
   * `vsp {file}` splits the current window vertically, loads `{file}` into the new window
   * `<C-w>w cycles between windows
-  * `<C-w>{h,j,k,l} Focus the window with directions
+  * `<C-w>{h,j,k,l}` Focus the window with directions
   * `cl` or `<C-w>c` closes current active window
   * `on` or `<C-w>o` keeps only current window
   * `<C-w>=` equalizes width and height of all windows
@@ -101,3 +101,11 @@
   * `{n}<C-w>_` sets current active window height to `n` rows
   * `{n}<C-w>|` sets currents active window width to `n` columns
   * Watch screencast on Vimcasts.org: http://vimcasts.org/e/7 to know more about the possibilities of rearranging windows
+  * `:tabe {filename}` opens file in a new tab
+  * `<C-w>T` moves current window into a new tab
+  * `:tabc` closes current tab
+  * `:tabo` keep only current tab
+  * `:tabn {n}` or `{n}gt` switches to tab page number `n`
+  * `:tabn` or `gt` switches next tab page
+  * `:tabp` or `gT` switches previous tab page
+  * `:tabmove {n}` move current tab to the `n` position
