@@ -115,3 +115,6 @@
 	* `:pwd` same usage as `pwd` in bash shell
   * `%:h <Tab>` in Command Line Mode is expanded to current relative buffer path
   * `%%` same effect as `%:h <Tab>` if set a `cnoremap` in `.vimrc` as in Vim-tips.md
+	* `:set path+={path}` add more paths for `:find`, `**` can be used for all subfolders
+	* `:find {filename}` open file searched in paths set above
+	* `rails.vim` is the plugin for RoR development: `https://github.com/tpope/vim-rails`
