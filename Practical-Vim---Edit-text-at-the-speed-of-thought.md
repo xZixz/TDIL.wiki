@@ -114,8 +114,8 @@
   * `:tabp` or `gT` switches previous tab page
   * `:tabmove {n}` move current tab to the `n` position
 
-> July 10 2017
-	* `:pwd` same usage as `pwd` in bash shell
+> July 11 2017
+  * `:pwd` same usage as `pwd` in bash shell
   * `%:h <Tab>` in Command Line Mode is expanded to current relative buffer path
   * `%%` same effect as `%:h <Tab>` if set a `cnoremap` in `.vimrc` as in Vim-tips.md
   * `:set path+={path}` add more paths for `:find`, `**` can be used for all subfolders
@@ -124,3 +124,5 @@
   * `:e.` opens file explorer for current working directory
   * `:E` opens file explorer for the directory of the active buffer
   * `:Sexplore` `:Vexplore` opens file explorer in a horizontal and vertical split window respectively
+  * When writing a buffer to nonexistent directories (use `:e {filename}` to create a file), make the directory by `:!mkdir -p %:h` first, then `:w`
+  * When editing a file, then save but you don't have permission (need root permission), user this command in Command Line Mode: `:w !sudo tee % > /dev/null`
