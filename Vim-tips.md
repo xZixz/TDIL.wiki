@@ -43,3 +43,10 @@ cd ~/.vim/bundle
 git clone git://github.com/tpope/vim-unimpaired.git
 ```
 
+## Add `%:h` expansion
+
+Add this to `.vimrc`
+
+```
+cnoremap <expr> %% getcmdtype() == ':' ? expand('%:h').'/' : '%%'
+```
