@@ -14,6 +14,8 @@
   * `daw` delete the word where the cursor stands in, `aw` is the text object for selecting current word
   * `w` moves the cursor to the first character of a word
   * `b` is `w` in reversed direction
+  * `e` moves the cursor the end character of a word
+  * `ge` is `e` in reversed direction
   * `<C-a>` increases the nearest ahead number by 1(default)
   * `<C-x>` same as `<C-a>` but with substraction
   * `dap` delete an entire paragraph, `p`-`{motion}` is for paragraph
@@ -92,7 +94,7 @@
   * `<C-w>v` splits the current window vertically
   * `sp {file}` splits the current window horizontally, loads `{file}` into the new window
   * `vsp {file}` splits the current window vertically, loads `{file}` into the new window
-  * `<C-w>w cycles between windows
+  * `<C-w>w` cycles between windows
   * `<C-w>{h,j,k,l}` Focus the window with directions
   * `cl` or `<C-w>c` closes current active window
   * `on` or `<C-w>o` keeps only current window
@@ -115,6 +117,6 @@
 	* `:pwd` same usage as `pwd` in bash shell
   * `%:h <Tab>` in Command Line Mode is expanded to current relative buffer path
   * `%%` same effect as `%:h <Tab>` if set a `cnoremap` in `.vimrc` as in Vim-tips.md
-	* `:set path+={path}` add more paths for `:find`, `**` can be used for all subfolders
-	* `:find {filename}` open file searched in paths set above
-	* `rails.vim` is the plugin for RoR development: `https://github.com/tpope/vim-rails`
+  * `:set path+={path}` add more paths for `:find`, `**` can be used for all subfolders
+  * `:find {filename}` open file searched in paths set above
+  * `rails.vim` is the plugin for RoR development: `https://github.com/tpope/vim-rails`
