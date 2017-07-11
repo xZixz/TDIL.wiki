@@ -78,6 +78,7 @@
 > July 9 2017
   * `:ls` shows all the buffers loaded
   * `:bprev, :bnext, :bfirst, :blast, :b{num}` navigate to a buffer, `:bp, :bn, :bf, :bl` are for short respectively
+  * `:{num}bd` delete a specific buffer
   * `[b, ]b, [B, ]B` are the same as above respectively if use `unimpaired` plugin
   * `<C-^>` toggles between current buffer and last viewed buffer
 
@@ -120,3 +121,6 @@
   * `:set path+={path}` add more paths for `:find`, `**` can be used for all subfolders
   * `:find {filename}` open file searched in paths set above
   * `rails.vim` is the plugin for RoR development: `https://github.com/tpope/vim-rails`
+  * `:e.` opens file explorer for current working directory
+  * `:E` opens file explorer for the directory of the active buffer
+  * `:Sexplore` `:Vexplore` opens file explorer in a horizontal and vertical split window respectively
