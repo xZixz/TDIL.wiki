@@ -18,3 +18,28 @@ call it ".speedswapper". Then type in the terminal:
 Put this in `~/.vimrc` file
 
 ```set number```
+
+> July 11 2017
+## Install pathogen.vim
+Execute these commands
+
+```
+mkdir ~/.vim/autoload && mkdir ~/.vim/bundle
+curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim
+```
+
+Add this to `.vimrc`
+
+```
+execute pathogen#infect()
+```
+
+## Install unimpaired.vim
+Need install pathogen.vim first
+
+Executes these commands
+```
+cd ~/.vim/bundle
+git clone git://github.com/tpope/vim-unimpaired.git
+```
+
