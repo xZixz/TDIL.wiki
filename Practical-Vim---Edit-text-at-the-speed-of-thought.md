@@ -77,6 +77,7 @@
   * `:ls` shows all the buffers loaded
   * `:bprev, :bnext, :bfirst, :blast, :b{num}` navigate to a buffer, `:bp, :bn, :bf, :bl` are for short respectively
   * `[b, ]b, [B, ]B` are the same as above respectively if use `unimpaired` plugin
+  * `<C-^>` toggles between current buffer and last viewed buffer
 
 
 > July 10 2017
@@ -84,7 +85,7 @@
   * `:args` show argument lists
   * `**` wildcard used for recursing down the subfolers
   * `:args \`command\`` output the command result to `args`
-  * `:e` read file from dist back into the buffer
+  * `:e` read file from disk back into the buffer
   * `:qa` close all windows
   * `:wa` write all modified buffers to disk
   * `<C-w>s` splits the current window horizontally
@@ -109,3 +110,8 @@
   * `:tabn` or `gt` switches next tab page
   * `:tabp` or `gT` switches previous tab page
   * `:tabmove {n}` move current tab to the `n` position
+
+> July 10 2017
+	* `:pwd` same usage as `pwd` in bash shell
+  * `%:h <Tab>` in Command Line Mode is expanded to current relative buffer path
+  * `%%` same effect as `%:h <Tab>` if set a `cnoremap` in `.vimrc` as in Vim-tips.md
