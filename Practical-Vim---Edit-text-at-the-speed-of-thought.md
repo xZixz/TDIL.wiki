@@ -130,3 +130,4 @@
 > July 12 2017
   * `g{motion}` applies motions on display lines, motions can be `j`, `k`, `0`, `^`
   * `^` goes to first non blank character of the line
+  * `W, B, E, gE` same effects as `w, b, e, ge` but on WORD-wise, while the downcase ones effect on word-wise
