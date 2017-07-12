@@ -126,3 +126,7 @@
   * `:Sexplore` `:Vexplore` opens file explorer in a horizontal and vertical split window respectively
   * When writing a buffer to nonexistent directories (use `:e {filename}` to create a file), make the directory by `:!mkdir -p %:h` first, then `:w`
   * When editing a file, then save but you don't have permission (need root permission), user this command in Command Line Mode: `:w !sudo tee % > /dev/null`
+
+> July 12 2017
+  * `g{motion}` applies motions on display lines, motions can be `j`, `k`, `0`, `^`
+  * `^` goes to first non blank character of the line
