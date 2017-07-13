@@ -146,11 +146,16 @@
   * `{a,i}p` text object for current paragraph
   * `m{a-zA-Z}` issues a mark, lowercase marks used for local buffer, uppercase marks used for global.
   * `'{mark}` jumps to the marked position
-  * `\`{mark}` jumps to the marked line, stands the first non-blank character
-  * `\`\`` positon before the last jump within current file
-  * `\`.` location of the last change
-  * `\`^` location of the last insertion
-  * `\`[` Start of last change or yank
-  * `\`]` End of last change or yank
-  * `\`<` Start of last visual selection
-  * `\`>` End of last visual selection
+  * `` `{mark}`` jumps to the marked line, stands the first non-blank character
+  * ` `` ` positon before the last jump within current file
+  * `` `.`` location of the last change
+  * `` `^`` location of the last insertion
+  * `` `[`` Start of last change or yank
+  * `` `]`` End of last change or yank
+  * `` `<`` Start of last visual selection
+  * `` `>`` End of last visual selection
+  * `%` jumps between sets of parentheses: `(){}[]`...
+  * Use `matchit.vim` to have more matches using `%`, like `def/end` in Ruby
+  * Use `surround.vim` (http://github.comm/tpope/vim-surround) to:
+    * `S{parenthese}`in Visual Mode wrap a selection in `parenthese`
+    * `cs{parenthese}{parenthese}` stand cursor in side a block wraped by a pair of parentheses, replace by new pair or parenthese
