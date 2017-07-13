@@ -135,3 +135,8 @@
 
 > July 13 2017
   * `/{chars}` searches for the `chars`, a special `motion`, is an exclusive motion - the character the cursor standing on is excluded from the operation 
+  * `a`, `i` in text object stands for `all`, `inside` of the range of selection using text object.
+  * Coming after `a`, `i` in text object are `)`, `{`, `]`, `>`, `\``, `"`. They are the delimiters of the text object.
+  * `{a,i}t` text object of data in a xml tag
+  * `{a,i}b` same for `{a,i})`
+  * `{a,i}B` same for `{a,i}{`
