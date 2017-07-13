@@ -140,3 +140,7 @@
   * `{a,i}t` text object of data in a xml tag
   * `{a,i}b` same for `{a,i})`
   * `{a,i}B` same for `{a,i}{`
+  * `{a,i}w` text object for current word
+  * `{a,i}W` text object for current WORD
+  * `{a,i}s` text object for current sentence
+  * `{a,i}p` text object for current paragraph
