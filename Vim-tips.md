@@ -50,3 +50,12 @@ Add this to `.vimrc`
 ```
 cnoremap <expr> %% getcmdtype() == ':' ? expand('%:h').'/' : '%%'
 ```
+
+## Enable `matchit.vim`
+
+Add this to `.vimrc`
+```
+set nocompatible
+filetype plugin on
+runtime macros/matchit.vim
+```
