@@ -144,3 +144,13 @@
   * `{a,i}W` text object for current WORD
   * `{a,i}s` text object for current sentence
   * `{a,i}p` text object for current paragraph
+  * `m{a-zA-Z}` issues a mark, lowercase marks used for local buffer, uppercase marks used for global.
+  * `'{mark}` jumps to the marked position
+  * `\`{mark}` jumps to the marked line, stands the first non-blank character
+  * `\`\`` positon before the last jump within current file
+  * `\`.` location of the last change
+  * `\`^` location of the last insertion
+  * `\`[` Start of last change or yank
+  * `\`]` End of last change or yank
+  * `\`<` Start of last visual selection
+  * `\`>` End of last visual selection
