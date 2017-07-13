@@ -132,3 +132,6 @@
   * `^` goes to first non blank character of the line
   * `W, B, E, gE` same effects as `w, b, e, ge` but on WORD-wise, while the downcase ones effect on word-wise
   * `t{char}` places the cursor before the occurrence of the `{char}` - often used with `d{motion}` or `c{motion}`
+
+> July 13 2017
+  * `/{chars}` searches for the `chars`, a special `motion`, is an exclusive motion - the character the cursor standing on is excluded from the operation 
