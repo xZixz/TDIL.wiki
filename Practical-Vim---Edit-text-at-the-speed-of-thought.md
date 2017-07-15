@@ -175,3 +175,8 @@
   * `gi` moves cursor back to the last INSERT MODE buffer and switchs to INSERT MODE
   * `?{pattern}` searches pattern backward (reverse of `/`)
   * `#` is reverse of `*`
+  * `gf` opens the file with the name under the cursor
+  * `:set suffixesadd+={filesuffix}` to specify one of more file extensions for `gf` command
+  * Installs `bundler.vim`(https://github.com/tpope/vim-bundler) for Ruby project paths
+  * Installs `vim-ruby`(https://github.com/vim-ruby/vim-ruby) for for Ruby file-type which handles the setup of `suffixesadd` and `path`.
+
