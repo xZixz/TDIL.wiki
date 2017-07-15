@@ -159,3 +159,13 @@
   * Use `surround.vim` (http://github.comm/tpope/vim-surround) to:
     * `S{parenthese}`in Visual Mode wrap a selection in `parenthese`
     * `cs{parenthese}{parenthese}` stand cursor in side a block wraped by a pair of parentheses, replace by new pair or parenthese
+
+> July 14 2017
+  * `<C-o>`, `<C-i>` jumps back and forth between two files
+  * `(`, `)` jumps to start of previous/next sentence
+  * `{`, `}` jumps to start of previous/next paragraph
+  * `H`, `M`, `L` jumps to top/middle/bottom of screen
+  * `gf` jumps to the file name under the cursor
+  * `<C-]> jumps to definition of keyword under the curso
+  * `'{mark}`, `` `{mark}`` jumps to a mark
+  * `<C-i>` and `<Tab>` are the very same, map one key will effect the other key
