@@ -1,1 +1,1 @@
-Soon is not as good as now
+*Soon is not as good as now*
