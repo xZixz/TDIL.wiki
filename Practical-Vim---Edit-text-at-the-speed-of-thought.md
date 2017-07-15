@@ -179,4 +179,6 @@
   * `:set suffixesadd+={filesuffix}` to specify one of more file extensions for `gf` command
   * Installs `bundler.vim`(https://github.com/tpope/vim-bundler) for Ruby project paths
   * Installs `vim-ruby`(https://github.com/vim-ruby/vim-ruby) for for Ruby file-type which handles the setup of `suffixesadd` and `path`.
-
+  * Mark `mV` for the `~/.vimrc` file
+  * Mark `mM` for the file we stand before travel far
+  * Try to get into a habit of setting global mark before using any commands that interact with the quickfix list, and commands that interact with buffer and arguments lists
