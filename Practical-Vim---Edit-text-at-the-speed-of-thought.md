@@ -166,6 +166,12 @@
   * `{`, `}` jumps to start of previous/next paragraph
   * `H`, `M`, `L` jumps to top/middle/bottom of screen
   * `gf` jumps to the file name under the cursor
-  * `<C-]> jumps to definition of keyword under the curso
+  * `<C-]>` jumps to definition of keyword under the cursor
   * `'{mark}`, `` `{mark}`` jumps to a mark
   * `<C-i>` and `<Tab>` are the very same, map one key will effect the other key
+
+> July 15 2017
+  * `g;`, `g,` moves cursor back/forth to the last change in the change list
+  * `gi` moves cursor back to the last INSERT MODE buffer and switchs to INSERT MODE
+  * `?{pattern}` searches pattern backward (reverse of `/`)
+  * `#` is reverse of `*`
