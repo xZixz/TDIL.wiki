@@ -202,3 +202,5 @@
     * `":` Last Ex command
     * `"/` Last search pattern
   * `p` a selected region in VISUAL MODE will replace the selected region with the content in register, also write selected region to unname register
+  * Use `<C-r>{register}` in INSERT MODE to consistently `p` - puts the text in the register after the cursor position
+  * `gp` and `gP` put the cursor at the end of pasted text instead of at the beginning as `p` and `P` do
