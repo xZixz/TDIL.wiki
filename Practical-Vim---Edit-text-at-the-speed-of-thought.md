@@ -201,3 +201,4 @@
     * `".` Last inserted text
     * `":` Last Ex command
     * `"/` Last search pattern
+  * `p` a selected region in VISUAL MODE will replace the selected region with the content in register, also write selected region to unname register
