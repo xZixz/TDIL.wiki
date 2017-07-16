@@ -182,3 +182,8 @@
   * Mark `mV` for the `~/.vimrc` file
   * Mark `mM` for the file we stand before travel far
   * Try to get into a habit of setting global mark before using any commands that interact with the quickfix list, and commands that interact with buffer and arguments lists
+
+> July 16 2017
+  * `xp` this combo can swap position of two characters standing next to each other
+  * `ddp` combo swaps two consecutive lines
+  * `yyp` combo duplicates a line and place after current line
