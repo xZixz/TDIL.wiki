@@ -156,7 +156,7 @@
   * `` `>`` End of last visual selection
   * `%` jumps between sets of parentheses: `(){}[]`...
   * Use `matchit.vim` to have more matches using `%`, like `def/end` in Ruby
-  * Use `surround.vim` (http://github.comm/tpope/vim-surround) to:
+  * Use `surround.vim` (https://github.com/tpope/vim-surround) to:
     * `S{parenthese}`in Visual Mode wrap a selection in `parenthese`
     * `cs{parenthese}{parenthese}` stand cursor in side a block wraped by a pair of parentheses, replace by new pair or parenthese
 
@@ -187,3 +187,17 @@
   * `xp` this combo can swap position of two characters standing next to each other
   * `ddp` combo swaps two consecutive lines
   * `yyp` combo duplicates a line and place after current line
+  * `"{register}` to choose a register to `y - yank`, `d - cut`, ... and `p - put`
+  * `""` is the unname register
+  * `"0` is the yank register that contains the text using `y - yank`
+  * When use an uppercase for register name, it appends text to the specified register, not overwrite
+  * `"_` is the black hole register which returns nothing, which can be helpful for `d` command with the purpose of not overwrite the unname register
+  * `P` puts the content of the register before the cursor
+  * `"+` register is synced with OS's clipboard, write data to it, data will go to OS's clipboard; get data from it, the data is from Os's clipboard
+  * `"*` register is synced with X11 windowing system, its name is `xterm_clipboard` which can see its availability in `:version` with a `+` before its name, otherwise `-`
+  * These are read-only registers whose values are set implicitly by Vim:
+    * `"%` Name of the current file
+    * `"#` Name of the alternate file
+    * `".` Last inserted text
+    * `":` Last Ex command
+    * `"/` Last search pattern
