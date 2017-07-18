@@ -207,3 +207,6 @@
   * When pasting the text using system paste command with Vim started with no setups (original state), Vim acts as though each character has been typed by hand. It may mess up the text in many ways, like if `autoindent` is on, each line of text may wander further and further to the right. It will not happen if we set `paste` option.
   * We can toggle the `paste` option by set a key like `<f5>` to it by the Ex command: `:set pastetoglle=<f5>`
   * The best way is to avoid toggling `paste` option by using `"+` register instead. Pasting from system clipboard can be done by `"+p`
+
+> July 17 2017
+  `Fucking do nothing`
