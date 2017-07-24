@@ -221,9 +221,12 @@
   `YOU 'VE JUST DOMINATED THE FUCKING DO NOTHING DAY STREAK`
 
 > July 21 -> 23 2017
-  K. LET CELEBRATE A WEEK DO NOTHIGN, LOSER.
+  K. LET CELEBRATE A WEEK DO NOTHING, LOSER.
 
 > July 24 2017
   * `q{register}` records a macro, save macro to `{register}`
   * `@{register}` executes the macro at `{register}`
   * `@@` reexecutes the last most recent invoked macro
+  * `{num}@{register}` executes the macro `num` times.
+  * When a motion fails, like `j` at the last line of the file or `n` when already at the last matched word, the macro aborts. Take this as a feature, not a bug. Put a big number before `{num}@{register}` so that we do not need to care how many times the macro repeats but just know it's a number that can cover all the file.
+  * You can record the `{motion}.` as a convenient macro for reapeating. The most nicely register to use for this purpose is `q`. It can be translated as `qq` to record, `@q` to repeat and `22@q` to fast repeat with a big number.
