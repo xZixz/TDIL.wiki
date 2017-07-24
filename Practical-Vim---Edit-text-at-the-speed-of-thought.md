@@ -224,3 +224,6 @@
   K. LET CELEBRATE A WEEK DO NOTHIGN, LOSER.
 
 > July 24 2017
+  * `q{register}` records a macro, save macro to `{register}`
+  * `@{register}` executes the macro at `{register}`
+  * `@@` reexecutes the last most recent invoked macro
