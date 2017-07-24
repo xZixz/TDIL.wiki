@@ -210,7 +210,17 @@
 
 > July 17 2017
   `Fucking do nothing`
+
 > July 18 2017
   `Another day fucking do nothing`
+
 > July 19 2017
   `Another fucking  day fucking do nothing`
+
+> July 20 2017
+  `YOU 'VE JUST DOMINATED THE FUCKING DO NOTHING DAY STREAK`
+
+> July 21 -> 23 2017
+  K. LET CELEBRATE A WEEK DO NOTHIGN, LOSER.
+
+> July 24 2017
