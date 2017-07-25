@@ -240,3 +240,5 @@
   * `wall`: apply `:w` to all files
   * `:let {variable}={value}` assigns the `value` to the `variable`, then the `variable`'s value can be insert to the document through expression register
   * `:echo {variable}` to print out the value of `variable` in COMMAND LINE MODE
+  * `:put {register}` to print out the content of the register. It always prints the content *below* the cursor and in a *new line*
+  * Macro in a register can be printed out, then editted and yanked back to the register.
