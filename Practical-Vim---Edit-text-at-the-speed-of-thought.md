@@ -231,3 +231,6 @@
   * When a motion fails, like `j` at the last line of the file or `n` when already at the last matched word, the macro aborts. Take this as a feature, not a bug. Put a big number before `{num}@{register}` so that we do not need to care how many times the macro repeats but just know it's a number that can cover all the file.
   * You can record the `{motion}.` as a convenient macro for reapeating. The most nicely register to use for this purpose is `q`. It can be translated as `qq` to record, `@q` to repeat and `22@q` to fast repeat with a big number.
   * When you use `{num}@{register}`, the macros are executed by sequence while using VISUAL MODE then apply the register, the macros are executed in parallel
+
+> July 25 2017
+  * `q{uppercased-register}` to append keystrokes to `register`
