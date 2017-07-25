@@ -234,3 +234,7 @@
 
 > July 25 2017
   * `q{uppercased-register}` to append keystrokes to `register`
+  * `:source` or `:so` to source a `.vim` file
+  * `:argdo normal @{register}` applies the macro to all files. When record the macro the first time on a buffer, resist the urge to save the file with `:w` for turning back the original state of the file (before we record the change) by using `:e!` (`:edit!`). Then the command to apply the macro to all files will not apply to the first buffer twice
+  * To execute the macro on files in series, append `:next` command in the macro. Then use `{big-enough-number}@{register}`. In applying the macro on files, in most cases, it's better to apply in series so that you can identify the error quickly
+  * `wall`: apply `:w` to all files
