@@ -245,3 +245,5 @@
   * Setting `ignorecase` for  enabling Vim's search patterns case insensitivity
   * Enable `smartcase` will override `ignorecase`. When `smartcase` is set, if your search pattern got any uppercase character, your search pattern will be case sensitive, if your search pattern is all lowercase character, your search pattern will be case insensitive.
   * Appending `\c`, `\C` at anywhere of your search pattern will override the two options above. `\c` is for case insensitive, `\C` is for case sensitive
+  * Start a search pattern with `\v` to treat regular expression almost same way as Perl, Python or Ruby which no need to escape special meaning character
+  * `\x` in Vim regular expression is short for `[0-9a-fA-F]`(hex character).
