@@ -244,4 +244,4 @@
   * Macro in a register can be printed out, then editted and yanked back to the register.
   * Setting `ignorecase` for  enabling Vim's search patterns case insensitivity
   * Enable `smartcase` will override `ignorecase`. When `smartcase` is set, if your search pattern got any uppercase character, your search pattern will be case sensitive, if your search pattern is all lowercase character, your search pattern will be case insensitive.
-  * Appending `\c`, `\C` at the end of your search pattern will override the two options above. `\c` is for case insensitive, `\C` is for case sensitive
+  * Appending `\c`, `\C` at anywhere of your search pattern will override the two options above. `\c` is for case insensitive, `\C` is for case sensitive

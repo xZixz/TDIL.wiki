@@ -59,3 +59,8 @@ set nocompatible
 filetype plugin on
 runtime macros/matchit.vim
 ```
+
+## Screen cast of Vim
+**Vimcast**: http://vimcast.org/
+
+**Upcase**: https://upcase.com/vim
