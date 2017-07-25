@@ -242,3 +242,6 @@
   * `:echo {variable}` to print out the value of `variable` in COMMAND LINE MODE
   * `:put {register}` to print out the content of the register. It always prints the content *below* the cursor and in a *new line*
   * Macro in a register can be printed out, then editted and yanked back to the register.
+  * Setting `ignorecase` for  enabling Vim's search patterns case insensitivity
+  * Enable `smartcase` will override `ignorecase`. When `smartcase` is set, if your search pattern got any uppercase character, your search pattern will be case sensitive, if your search pattern is all lowercase character, your search pattern will be case insensitive.
+  * Appending `\c`, `\C` at the end of your search pattern will override the two options above. `\c` is for case insensitive, `\C` is for case sensitive
