@@ -251,3 +251,4 @@
 > July 26 2017
   * `\V` - `very nomagic`- means that in the pattern after it, only the back slash has a special meaning  
   * As a general rule, use `\v` for regular expression search, user `\V` for verbatim search
+  * `\_s` is stand for `space` in Vim regex
