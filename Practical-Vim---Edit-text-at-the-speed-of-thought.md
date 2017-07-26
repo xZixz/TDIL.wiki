@@ -252,3 +252,6 @@
   * `\V` - `very nomagic`- means that in the pattern after it, only the back slash has a special meaning  
   * As a general rule, use `\v` for regular expression search, user `\V` for verbatim search
   * `\_s` is stand for `space` in Vim regex
+  * `<` `>` in Vim regex are delemiters for word boundary. It matches the exact word of the pattern, not inside any longer word
+  * To use parentheses in Vim regex without capturing it, add `%` before the parentheses
+  * `g*` and `g#` perform searches like `*` and `#` but without word delimiters
