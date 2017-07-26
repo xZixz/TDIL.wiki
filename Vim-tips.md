@@ -64,3 +64,5 @@ runtime macros/matchit.vim
 **Vimcast**: http://vimcast.org/
 
 **Upcase**: https://upcase.com/vim
+
+**Derekwyatt*: http://derekwyatt.org/vim/tutorials
