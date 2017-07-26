@@ -247,3 +247,7 @@
   * Appending `\c`, `\C` at anywhere of your search pattern will override the two options above. `\c` is for case insensitive, `\C` is for case sensitive
   * Start a search pattern with `\v` to treat regular expression almost same way as Perl, Python or Ruby which no need to escape special meaning character
   * `\x` in Vim regular expression is short for `[0-9a-fA-F]`(hex character).
+
+> July 26 2017
+  * `\V` - `very nomagic`- means that in the pattern after it, only the back slash has a special meaning  
+  * As a general rule, use `\v` for regular expression search, user `\V` for verbatim search
