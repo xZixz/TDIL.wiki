@@ -255,3 +255,4 @@
   * `<` `>` in Vim regex are delemiters for word boundary. It matches the exact word of the pattern, not inside any longer word
   * To use parentheses in Vim regex without capturing it, add `%` before the parentheses
   * `g*` and `g#` perform searches like `*` and `#` but without word delimiters
+  * `zs` and `ze` are used for "crop" the match from a pattern, `zs` stands for start, `ze` stands for end stands for start, `ze` stands for end
