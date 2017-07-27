@@ -269,3 +269,4 @@
   * `<C-r><C-w>` autocompletes the searc field using the remainder of the current preview match
   * `:%s///gn` to echo out the number of matches. `%s` actually is `substitue` but the option `/n` simply makes it ignore the replace and count  only
   * Append `/e` after a pattern to put the cursor at the end of the match after each move - it's an search offset
+  * `q/` to open a buffer window of history of search patterns, you can use all the power of editing of Vim there
