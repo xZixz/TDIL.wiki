@@ -266,3 +266,4 @@
   * Disable `wrapscan` to search to the end of the document without wrapping around
   * To 'unset' an option, use `:set no{option}`, add `no` prefix to `option` or `:set {option}!`, append suffix `!` to `option`
   * `:noh` in short of `:nohlsearch` will turn off hightlight temprorarily until the next search
+  * `<C-r><C-w>` autocompletes the searc field using the remainder of the current preview match
