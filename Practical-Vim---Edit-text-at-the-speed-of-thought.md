@@ -268,3 +268,4 @@
   * `:noh` in short of `:nohlsearch` will turn off hightlight temprorarily until the next search
   * `<C-r><C-w>` autocompletes the searc field using the remainder of the current preview match
   * `:%s///gn` to echo out the number of matches. `%s` actually is `substitue` but the option `/n` simply makes it ignore the replace and count  only
+  * Append `/e` after a pattern to put the cursor at the end of the match after each move - it's an search offset
