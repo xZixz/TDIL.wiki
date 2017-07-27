@@ -258,3 +258,9 @@
   * `zs` and `ze` are used for "crop" the match from a pattern, `zs` stands for start, `ze` stands for end stands for start, `ze` stands for end
   * Even for `\V` search, there are characters that needs to escape: `\`, `/` - in forward seach, `?` - in backward search
   * In expression register prompt, we can use `escape({string}, {char})` to programmatically escape the `char`. To serve the purpose above, we can use `escape({register}, '/\')` for forward searching, and `escape({register}, '?\')` for backward searching
+
+> July 27 2017
+  * `N` traverse search in inversion of `n`
+  * `?` same function as `/` but backward
+  * Vim uses the last search pattern if we do this `/<CR>` or `?<CR>`
+  * Disable `wrapscan` to search to the end of the document without wrapping around
