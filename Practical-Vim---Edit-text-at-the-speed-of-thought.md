@@ -256,7 +256,7 @@
   * To use parentheses in Vim regex without capturing it, add `%` before the parentheses
   * `g*` and `g#` perform searches like `*` and `#` but without word delimiters
   * `zs` and `ze` are used for "crop" the match from a pattern, `zs` stands for start, `ze` stands for end stands for start, `ze` stands for end
-  * Even for `\V` search, there are characters that needs to escape: `\`, `/` - in forward seach, `?` - in backward search
+  * Even for `\V` search, there are characters that needs to escape: `\`, `/` - in forward search, `?` - in backward search
   * In expression register prompt, we can use `escape({string}, {char})` to programmatically escape the `char`. To serve the purpose above, we can use `escape({register}, '/\')` for forward searching, and `escape({register}, '?\')` for backward searching
 
 > July 27 2017
@@ -270,3 +270,12 @@
   * `:%s///gn` to echo out the number of matches. `%s` actually is `substitue` but the option `/n` simply makes it ignore the replace and count  only
   * Append `/e` after a pattern to put the cursor at the end of the match after each move - it's an search offset
   * `q/` to open a buffer window of history of search patterns, you can use all the power of editing of Vim there
+
+> July 28 2017 - no progress this day
+
+> July 29 2017 - no progress this day too
+
+> July 30 2017 - no progress this fucking day too
+
+> July 31 2017
+  * Install `vim-visual-star-search`: [Github](https://githubb.com/nelstrom/vim-visual-start-search) for using `*` to search for selected word
