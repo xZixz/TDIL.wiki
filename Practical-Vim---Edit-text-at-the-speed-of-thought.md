@@ -279,3 +279,21 @@
 
 > July 31 2017
   * Install `vim-visual-star-search`: [Github](https://githubb.com/nelstrom/vim-visual-start-search) for using `*` to search for selected word
+
+> August 1 2017
+  * `:[range]s[ubstitute]/{pattern}/{string}/[flags]` is the syntax of subtitute command
+  * `g` flag is `globally`, causing it to change all matches within a line rather than a single occurence
+  * `c` flag is `confirm`, to ask for rejecting each change
+  * `n` flag is for showing the number of ocurrences
+  * `e` flag is to silence the error when matching like `Pattern not found.` error
+  * `&` flag tells Vim to reuse the flags from the previous substitute
+  * Special characters used in search patterns:
+    * `\r` carriage return
+    * `\t` tab character
+    * `\\` single backslash
+    * `\1` first submatch
+    * `\2` second submatch (and so on, up to `\9`)
+    * `\0` entire matched pattern
+    * `&` entire matched pattern
+    * `~` string from previous invocation of `:substitute`
+    * `\=` evaluate expression, use result as replacement
