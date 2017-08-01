@@ -298,3 +298,11 @@
     * `~` string from previous invocation of `:substitute`
     * `\=` evaluate expression, use result as replacement
   * To search all file use `%s` and `\g` flag, `%` is the range for entire file
+  * `<C-e>` scrolls the screen up
+  * `<C-y>` scrolls the screen down
+  * When use `\c` flag in substitution, Vim will ask us to respond to each of the matches:
+    * `y` - substitute this match
+    * `n` - skipp this match
+    * `q` - quiting substituting
+    * `l` - substitutes this match then quit
+    * `a` - substitues this and any remaining matches
