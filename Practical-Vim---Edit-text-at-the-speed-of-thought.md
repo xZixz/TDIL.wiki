@@ -297,3 +297,4 @@
     * `&` entire matched pattern
     * `~` string from previous invocation of `:substitute`
     * `\=` evaluate expression, use result as replacement
+  * To search all file use `%s` and `\g` flag, `%` is the range for entire file
