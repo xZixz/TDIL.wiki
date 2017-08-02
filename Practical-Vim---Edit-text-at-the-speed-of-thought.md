@@ -312,3 +312,7 @@
   * In the replacement field, the `\=` item tells Vim to evaluate a Vim script expression. In Vim script, `@{register}` refer to content of a register. 
   * `:let @{register}=` assign the `{register}` value
   * In combination, we can use this: `:%s//\=@a/g` to use the pattern in `\` register for search pattern and content in `a` register as the replacement field
+  * `g&` repeat the last search with `%` appendding at the start, means repeat the last search across the entire file
+  * `gv` reselects the last selected block, switch to Visual Mode
+  * `:&` repeats the last substitute without flags
+  * `:&&` makes a complete combo for redo a substitute command
