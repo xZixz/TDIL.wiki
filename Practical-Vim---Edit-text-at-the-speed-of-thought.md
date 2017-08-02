@@ -306,3 +306,6 @@
     * `q` - quiting substituting
     * `l` - substitutes this match then quit
     * `a` - substitues this and any remaining matches
+
+> August 2 2017
+  * `<C-r>/` at the command line pastes the contents of the last search register if you want to complete the search command instead using blank search pattern for the latest search pattern.
