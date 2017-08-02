@@ -1,5 +1,5 @@
-# Google Translate on the shell 
-## Intsall
+## Google Translate on the shell 
+### Intsall
 
 Install `gawk`
 ```
@@ -13,7 +13,7 @@ $ cd translate-shell/
 $ make
 $ [sudo] make install
 ```
-## Usage
+### Usage
 Translate a word into Vietnamese
 ```
 $ trans :vi word
