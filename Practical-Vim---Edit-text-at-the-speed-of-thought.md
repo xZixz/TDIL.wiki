@@ -319,3 +319,6 @@
   * Substitute command can be used do move `submatch`es in match pattern using `capture` - `\{num}`
   * `submatch({register})` returns the value of `register` in Vim script expression
   * [Abolish.vim](https://github.com/tpope/vim-abolish) is a terrific plugin should read
+  * `:vimgrep` is a built-in search engine in Vim, the output will go into a `quickfix` list, which can be viewed by `:copen`, usage: `:vimgrep {pattern} {file_range}
+  * Install [qargs.vim](https://github.com/nelstrom/vim-qargs) to use `:Qargs` to populate file names from `:vimgrep` command to argument list
+  * Use `:argdo` to apply substitution on all file in argument list
