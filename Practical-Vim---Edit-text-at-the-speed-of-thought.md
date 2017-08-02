@@ -318,3 +318,4 @@
   * `:&&` makes a complete combo for redo a substitute command
   * Substitute command can be used do move `submatch`es in match pattern using `capture` - `\{num}`
   * `submatch({register})` returns the value of `register` in Vim script expression
+  * [Abolish.vim](https://github.com/tpope/vim-abolish) is a terrific plugin should read
