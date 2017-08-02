@@ -316,3 +316,4 @@
   * `gv` reselects the last selected block, switch to Visual Mode
   * `:&` repeats the last substitute without flags
   * `:&&` makes a complete combo for redo a substitute command
+  * Substitute command can be used do move `submatch`es in match pattern using `capture` - `\{num}`
