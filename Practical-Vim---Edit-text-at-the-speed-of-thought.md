@@ -331,3 +331,4 @@
 > August 7 2017
   * `:[range] global[!] /{pattern}/ [cmd]` is the syntax of `:global` command
   * Default `range` of `:global` command is entire file (`%`)
+  * `:g` is short for `:global`, `:v` is short for `:vglobal` which applies command the lines which do no match the `pattern`
