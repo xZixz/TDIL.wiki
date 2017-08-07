@@ -325,3 +325,9 @@
 
 > August 3 2017
   Fucking do nothing again - loser needs to double it tomorrow
+
+> August 4 5 6 2017 - you were forgiven
+
+> August 7 2017
+  * `:[range] global[!] /{pattern}/ [cmd]` is the syntax of `:global` command
+  * Default `range` of `:global` command is entire file (`%`)
