@@ -18,3 +18,6 @@ Translate a word into Vietnamese
 ```
 $ trans :vi word
 ```
+
+## Go back to previous foler in shell
+`$ cd -`
