@@ -340,7 +340,7 @@
   * `:!ctags -R` generates `tags` file in Vim
   * Create a mapping for invoke `ctags`: `:nnoremap <f5> :!ctags -R<CR>`
   * `:autocmd BufWritePost * call system("ctags -R")` to setup autocommand that invokes `ctags` every time saving changes to a file
-  * Also *must* visit [Effortless Ctags with Git](http://tbaggery.com/2011/08/08/effortless-ctags-with-git.html) to set up hooks for `post-commit`, `post-merge` and `post-checkout`
+  * Also **must** visit [Effortless Ctags with Git](http://tbaggery.com/2011/08/08/effortless-ctags-with-git.html) to set up hooks for `post-commit`, `post-merge` and `post-checkout`
   * `<C-]>` makes cursor jump from the keyword under the cursor to the definition
   * `<C-t>` back to the previous definiton in tag history
   * `g<C-]>` shows a list of choices form the tag match list then enter the number(destination) to jump to the definition
