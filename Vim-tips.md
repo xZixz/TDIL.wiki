@@ -66,3 +66,18 @@ runtime macros/matchit.vim
 **Upcase**: https://upcase.com/vim
 
 **Derekwyatt*: http://derekwyatt.org/vim/tutorials
+
+> August 8 2017
+## Install `ctags`
+
+Ubuntu:
+
+```$ sudo apt-get install exuberant-ctags```
+
+OSX:
+
+```$ brew install ctags```
+
+Check `ctags` is installed:
+
+```$ ctags --help```
