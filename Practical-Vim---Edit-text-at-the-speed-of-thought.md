@@ -341,3 +341,14 @@
   * Create a mapping for invoke `ctags`: `:nnoremap <f5> :!ctags -R<CR>`
   * `:autocmd BufWritePost * call system("ctags -R")` to setup autocommand that invokes `ctags` every time saving changes to a file
   * Also *must* visit [Effortless Ctags with Git](http://tbaggery.com/2011/08/08/effortless-ctags-with-git.html) to set up hooks for `post-commit`, `post-merge` and `post-checkout`
+  * `<C-]>` makes cursor jump from the keyword under the cursor to the definition
+  * `<C-t>` back to the previous definiton in tag history
+  * `g<C-]>` shows a list of choices form the tag match list then enter the number(destination) to jump to the definition
+  * `:tnext`, `:tprev`, `:tfirst`, `:tlast` for jumping around matching tags
+  * `]t`, `[t` are recommended to use than above, `umimpaired.vim` is needed
+  * `:tselect` prompts user to choose an item for the tag match list
+  * `:tag {keyword}` to jump to the first tag that matches
+  * `:tjump {keyword}` prompts user to select from multiple matches for `{keyword}`
+  * 2 above can use regular expression in `{keyword}`, and can use `tab` for autocompletion, sometime it's faster than moving the cursor to the text then use `<C-]>`
+  * `:pop` reverses through the tag history
+  * `:tag` advances through the tag history
