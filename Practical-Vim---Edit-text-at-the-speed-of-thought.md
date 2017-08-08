@@ -332,3 +332,7 @@
   * `:[range] global[!] /{pattern}/ [cmd]` is the syntax of `:global` command
   * Default `range` of `:global` command is entire file (`%`)
   * `:g` is short for `:global`, `:v` is short for `:vglobal` which applies command the lines which do no match the `pattern`
+
+> August 8 2017
+  * `:g/{pattern}/[range][cmd]` is the general form of the command of `:g/{start}/ .,{finish} [cmd]` which will apply the `cmd` for each block from `{start}` to `{finish}`
+  * `:g/{pattern}/sil` - add `sil` as `silent` to mute all the messages echoed by `cmd`
