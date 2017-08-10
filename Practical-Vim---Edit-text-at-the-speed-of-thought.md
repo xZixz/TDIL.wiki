@@ -352,3 +352,5 @@
   * 2 above can use regular expression in `{keyword}`, and can use `tab` for autocompletion, sometime it's faster than moving the cursor to the text then use `<C-]>`
   * `:pop` reverses through the tag history
   * `:tag` advances through the tag history
+
+> August 9 2017 do nothing day AGAIN, you should be ashamed of yourself
