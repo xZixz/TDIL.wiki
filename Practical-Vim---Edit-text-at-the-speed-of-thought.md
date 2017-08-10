@@ -354,3 +354,7 @@
   * `:tag` advances through the tag history
 
 > August 9 2017 do nothing day AGAIN, you should be ashamed of yourself
+
+> August 10 2017
+  * `:make` to compile C code using Vim Command Line, if there are errors, Vim will jump to the first error.
+  * `:make!` will keep the cursor where it is, and not jump to the error
