@@ -367,3 +367,5 @@
   * `:cc N` - jump to `n`th item
   * `:copen` - open quickfix window
   * `:cclose` - close quickfix window
+  * `:colder` - revert to an older version of quick fix list
+  * `:cnewer` - rever form and older verion to a newer one
