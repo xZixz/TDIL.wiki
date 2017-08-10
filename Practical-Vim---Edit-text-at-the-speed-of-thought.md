@@ -358,3 +358,12 @@
 > August 10 2017
   * `:make` to compile C code using Vim Command Line, if there are errors, Vim will jump to the first error.
   * `:make!` will keep the cursor where it is, and not jump to the error
+  * `:cnext` - `:cn` jump to next item in quickfix list
+  * `:cprev` - `:cp` jump to previous item in quickfix list
+  * `:cfirst` - jump to first item in quickfix list
+  * `:clast` - jump to last item in quickfix list
+  * `:cnfile` - jump to first item in next file
+  * `:cpfile` - jump to last item in previous file
+  * `:cc N` - jump to `n`th item
+  * `:copen` - open quickfix window
+  * `:cclose` - close quickfix window
