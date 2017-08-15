@@ -369,3 +369,11 @@
   * `:cclose` - close quickfix window
   * `:colder` - revert to an older version of quick fix list
   * `:cnewer` - rever form and older verion to a newer one
+
+> August 11 2017
+> August 12 2017
+> August 13 2017
+> August 14 2017
+
+> August 15 2017
+  * `:grep` wraps `grep` of bash shell, write the result to the quickfix list
