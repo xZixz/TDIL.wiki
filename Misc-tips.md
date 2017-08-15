@@ -3,7 +3,7 @@
 
 Install `gawk`
 ```
-sudo apt-get -install gawk
+sudo apt-get install gawk
 ```
 
 Install from github
@@ -21,3 +21,10 @@ $ trans :vi word
 
 ## Go back to previous foler in shell
 `$ cd -`
+
+## Use `ack` - nice alternative for `grep`
+
+Install
+```
+sudo apt-get install ack
+```
