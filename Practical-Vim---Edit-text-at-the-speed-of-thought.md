@@ -383,3 +383,12 @@
     * Example: `:set grepprg=ack\ --nogroup\ --column\ $*`, `:set grepformat=%f:%l:%c:%m`
   * `vim[grep]` uses the regular expression to search in the files
   * Leaving the search field of `:vim[grep]` empty will make the search matches every line in every file
+  * `<C-n>` and `<C-p>` commands invoke generic keyword autocompletion
+  * Autocompletion prefixed with `<C-x>`
+    * `<C-x><C-n>` current buffer keywords
+    * `<C-x><C-i>` included file keywords
+    * `<C-x><C-]>` `tags` file keywords
+    * `<C-x><C-k>` dictionary lookup
+    * `<C-x><C-l>` whole line completion
+    * `<C-x><C-f>` filename completion
+    * `<C-x><C-o>` Omni-completion
