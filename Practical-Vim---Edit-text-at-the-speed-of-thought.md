@@ -381,3 +381,5 @@
   * `grepformat` setting tells Vim how to parse the output from the command in `grepprg`
   * `vim-fugitve` is a plug in with useful `grep`-like program
     * Example: `:set grepprg=ack\ --nogroup\ --column\ $*`, `:set grepformat=%f:%l:%c:%m`
+  * `vim[grep]` uses the regular expression to search in the files
+  * Leaving the search field of `:vim[grep]` empty will make the search matches every line in every file
