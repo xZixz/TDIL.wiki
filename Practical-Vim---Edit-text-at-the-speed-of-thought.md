@@ -377,3 +377,7 @@
 
 > August 15 2017
   * `:grep` wraps `grep` of bash shell, write the result to the quickfix list
+  * `grepprg` setting specifies what to run in the shell when Vim's `:grep` command is executed
+  * `grepformat` setting tells Vim how to parse the output from the command in `grepprg`
+  * `vim-fugitve` is a plug in with useful `grep`-like program
+    * Example: `:set grepprg=ack\ --nogroup\ --column\ $*`, `:set grepformat=%f:%l:%c:%m`
