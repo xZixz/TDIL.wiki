@@ -392,3 +392,14 @@
     * `<C-x><C-l>` whole line completion
     * `<C-x><C-f>` filename completion
     * `<C-x><C-o>` Omni-completion
+  * While the auto-complete dropdown is being shown, these keystrokes can be used to interact with it
+    * `<C-n>` uses the next match from the word list
+    * `<C-p>` uses the previous  match from the word list
+    * `<Down>` selects the next match from the list
+    * `<Up>` selects the previous match from the list
+    * `<C-y>` accepts current selected match - only needed when using `<Down>`/`<Up>` to navigate
+    * `<C-e>` reverts to originally typed text
+    * `<C-h>`/`<BS>` deletes one character from the current match
+    * `<C-l>` undos `<C-h>`
+    * `<{char}>` stops completion and insert `{char}`
+    * `<C-n><C-p>` combo to open the auto-complete list
