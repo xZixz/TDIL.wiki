@@ -414,3 +414,7 @@
   * `{num}z=` to choose the numbered suggestion without showing window
   * `:set spelllang=en_us` will check spelling on American way. Ex: moustache will be flagged as misspelled
   * If the `spelllang` is not supported yet, Vim will offer to fetch and install it
+  * `zg` add the word under the cursor to a spell file
+  * `zw` remove the word under the cursor to a spell file
+  * `zug` undoes `zg` or `zw`
+  * Add file for spell check (add vocabulary), add `setlocal spellfile+=~{filepath}`
