@@ -411,4 +411,6 @@
   * `[s` jumps to previous spelling error
   * `]s` jumps to next spelling error
   * `z=` open window which shows a list of spell suggestion
-  * `{num}z=` to choose the numberred suggestion without showing window
+  * `{num}z=` to choose the numbered suggestion without showing window
+  * `:set spelllang=en_us` will check spelling on American way. Ex: moustache will be flagged as misspelled
+  * If the `spelllang` is not supported yet, Vim will offer to fetch and install it
