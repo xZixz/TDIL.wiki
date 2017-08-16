@@ -403,3 +403,7 @@
     * `<C-l>` undos `<C-h>`
     * `<{char}>` stops completion and insert `{char}`
     * `<C-n><C-p>` combo to open the auto-complete list
+
+> August 16 2017
+  * `complete` option holdes a comma-separated list of one-letter flags, whose presence enables scanning of a particular place. The default setting is `complete=.,w,b,u,t,i`
+  * `:set complete-=i` to disable scanning of included files, `+=` for enabling the flag
