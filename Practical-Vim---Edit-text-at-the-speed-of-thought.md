@@ -17,7 +17,7 @@
   * `e` moves the cursor the end character of a word
   * `ge` is `e` in reversed direction
   * `<C-a>` increases the nearest ahead number by 1(default)
-  * `<C-x>` same as `<C-a>` but with substraction
+  * `<C-x>` same as `<C-a>` but with subtraction
   * `dap` delete an entire paragraph, `p`-`{motion}` is for paragraph
   * `gU{motion}` uppercase - `gUU` short for uppercase a line
   * `gu{motion}` downcase -`guu` short for downcase a line
@@ -312,7 +312,7 @@
   * In the replacement field, the `\=` item tells Vim to evaluate a Vim script expression. In Vim script, `@{register}` refer to content of a register. 
   * `:let @{register}=` assign the `{register}` value
   * In combination, we can use this: `:%s//\=@a/g` to use the pattern in `\` register for search pattern and content in `a` register as the replacement field
-  * `g&` repeat the last search with `%` appendding at the start, means repeat the last search across the entire file
+  * `g&` repeat the last search with `%` appending at the start, means repeat the last search across the entire file
   * `gv` reselects the last selected block, switch to Visual Mode
   * `:&` repeats the last substitute without flags
   * `:&&` makes a complete combo for redo a substitute command
@@ -342,7 +342,7 @@
   * `:autocmd BufWritePost * call system("ctags -R")` to setup autocommand that invokes `ctags` every time saving changes to a file
   * Also **must** visit [Effortless Ctags with Git](http://tbaggery.com/2011/08/08/effortless-ctags-with-git.html) to set up hooks for `post-commit`, `post-merge` and `post-checkout`
   * `<C-]>` makes cursor jump from the keyword under the cursor to the definition
-  * `<C-t>` back to the previous definiton in tag history
+  * `<C-t>` back to the previous definition in tag history
   * `g<C-]>` shows a list of choices form the tag match list then enter the number(destination) to jump to the definition
   * `:tnext`, `:tprev`, `:tfirst`, `:tlast` for jumping around matching tags
   * `]t`, `[t` are recommended to use than above, `umimpaired.vim` is needed
@@ -368,7 +368,7 @@
   * `:copen` - open quickfix window
   * `:cclose` - close quickfix window
   * `:colder` - revert to an older version of quick fix list
-  * `:cnewer` - rever form and older verion to a newer one
+  * `:cnewer` - revert form and older version to a newer one
 
 > August 11 2017
 > August 12 2017
@@ -400,10 +400,15 @@
     * `<C-y>` accepts current selected match - only needed when using `<Down>`/`<Up>` to navigate
     * `<C-e>` reverts to originally typed text
     * `<C-h>`/`<BS>` deletes one character from the current match
-    * `<C-l>` undos `<C-h>`
+    * `<C-l>` undoes `<C-h>`
     * `<{char}>` stops completion and insert `{char}`
     * `<C-n><C-p>` combo to open the auto-complete list
 
 > August 16 2017
-  * `complete` option holdes a comma-separated list of one-letter flags, whose presence enables scanning of a particular place. The default setting is `complete=.,w,b,u,t,i`
+  * `complete` option holds a comma-separated list of one-letter flags, whose presence enables scanning of a particular place. The default setting is `complete=.,w,b,u,t,i`
   * `:set complete-=i` to disable scanning of included files, `+=` for enabling the flag
+  * `:set spell` for flagging out bad spell words
+  * `[s` jumps to previous spelling error
+  * `]s` jumps to next spelling error
+  * `z=` open window which shows a list of spell suggestion
+  * `{num}z=` to choose the numberred suggestion without showing window
