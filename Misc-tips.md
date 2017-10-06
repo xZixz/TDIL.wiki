@@ -57,3 +57,13 @@ Restart the machine.
 
 Preference for keycodes: [Keyboard Scancodes](https://www.win.tue.nl/~aeb/linux/kbd/scancodes-1.html)
 
+## More Hot keys in shell
+
+`Ctrl+P` = `Up` which auto fill the command line with the last command
+`Ctrl+O` = `Enter` which clearly is an alternative for `Enter` key
+
+## Recall the last command in shell
+
+`!!` + `Enter` will execute the last command or `!-1` + `Enter` will also do
+
+**Magic space**: by adding `bind Space:magic-space` to `~/.bashrc` then pressing `Space` after the command `!!` will auto-expand the command for you, so you can inspect before the execution. `!{command}` will pull the last command run starting with `{command}`
